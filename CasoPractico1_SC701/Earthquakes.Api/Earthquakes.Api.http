@@ -1,0 +1,6 @@
+@Earthquakes.Api_HostAddress = http://localhost:5230
+
+GET {{Earthquakes.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
